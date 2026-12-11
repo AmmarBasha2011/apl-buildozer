@@ -1,0 +1,20 @@
+{
+  "name": "buildozer",
+  "package": "buildozer",
+  "version": "1.0.0",
+  "title": "مكتبة buildozer للغة APL",
+  "description": "مكتبة buildozer للغة APL. كلمات عربية للغة APL تلف حزمة buildozer.",
+  "entry": "buildozer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "buildozer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "buildozer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-buildozer"
+}
